@@ -23,7 +23,8 @@
   <table>
     <thead><tr><th>Suite</th><th>Total</th><th>Passed</th><th>Failed</th><th>Blocked</th><th>Pass Percentage</th></tr></thead>
     <tbody>
-      <tr><td>Maven unit and live REST Assured tests</td><td>15</td><td>15</td><td>0</td><td>0</td><td>100%</td></tr>
+      <tr><td>Maven unit tests (default run)</td><td>15</td><td>11</td><td>0</td><td>4 skipped (opt-in live tests)</td><td>100% of executed tests</td></tr>
+      <tr><td>REST Assured live API tests</td><td>4</td><td>4</td><td>0</td><td>0</td><td>100%</td></tr>
       <tr><td>Live assertion smoke tests</td><td>11</td><td>11</td><td>0</td><td>0</td><td>100%</td></tr>
       <tr><td>Booking/concurrency smoke tests</td><td>6</td><td>6</td><td>0</td><td>0</td><td>100%</td></tr>
       <tr><td>Playwright UI smoke tests</td><td>4</td><td>4</td><td>0</td><td>0</td><td>100%</td></tr>
@@ -31,12 +32,12 @@
   </table>
 
   <h2>Backend Package</h2>
-  <p>Command: <code>mvn clean package</code></p>
-  <p>Result: <span class="pass">BUILD SUCCESS</span>; 15 tests passed, 0 failures, 0 errors.</p>
+  <p>Commands: <code>mvn clean test</code> and <code>mvn -Dapi.tests.enabled=true -Dtest=LiveApiTest test</code></p>
+  <p>Result: <span class="pass">BUILD SUCCESS</span>; default run: 11 passed and 4 live tests skipped by default; live API run: 4 passed. No test failures or errors.</p>
 
   <h2>Frontend UI Suite</h2>
   <p>Command: <code>npm test</code> from <code>automation/ui-tests</code></p>
-  <p>Result: <span class="pass">4 passed, 0 failed</span>.</p>
+  <p>Result: <span class="pass">4 passed, 0 failed</span>. Playwright starts and stops the local backend and frontend through its webServer configuration.</p>
 
   <h2>Defects Found and Fixed</h2>
   <ul>
