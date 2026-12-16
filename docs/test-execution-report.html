@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Appointment Booking System - Test Execution Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; color: #1d2939; }
+    h1, h2 { color: #183a31; }
+    table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+    th, td { border: 1px solid #d0d5dd; padding: 8px; text-align: left; }
+    th { background: #eff8f5; }
+    .pass { color: #166534; font-weight: bold; }
+    .fixed { color: #854d0e; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Test Execution Report</h1>
+  <p><strong>Project:</strong> Appointment Booking System</p>
+  <p><strong>Execution date:</strong> 2026-12-14</p>
+  <p><strong>Environment:</strong> Windows, Java 21, Spring Boot 3.4.3, MySQL 8.0.45, React/Vite, Chromium</p>
+
+  <h2>Summary</h2>
+  <table>
+    <thead><tr><th>Suite</th><th>Total</th><th>Passed</th><th>Failed</th><th>Blocked</th><th>Pass Percentage</th></tr></thead>
+    <tbody>
+      <tr><td>Maven unit and live REST Assured tests</td><td>15</td><td>15</td><td>0</td><td>0</td><td>100%</td></tr>
+      <tr><td>Live assertion smoke tests</td><td>11</td><td>11</td><td>0</td><td>0</td><td>100%</td></tr>
+      <tr><td>Booking/concurrency smoke tests</td><td>6</td><td>6</td><td>0</td><td>0</td><td>100%</td></tr>
+      <tr><td>Playwright UI smoke tests</td><td>4</td><td>4</td><td>0</td><td>0</td><td>100%</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Backend Package</h2>
+  <p>Command: <code>mvn clean package</code></p>
+  <p>Result: <span class="pass">BUILD SUCCESS</span>; 15 tests passed, 0 failures, 0 errors.</p>
+
+  <h2>Frontend UI Suite</h2>
+  <p>Command: <code>npm test</code> from <code>automation/ui-tests</code></p>
+  <p>Result: <span class="pass">4 passed, 0 failed</span>.</p>
+
+  <h2>Defects Found and Fixed</h2>
+  <ul>
+    <li>DEF-001: CORS origin mismatch - fixed and verified.</li>
+    <li>DEF-002: Missing sample-data execution - data seeded and verified.</li>
+    <li>DEF-003: Invalid local JWT secret format - replaced locally and verified.</li>
+    <li>DEF-004: Incorrect Playwright dashboard heading locator - fixed and passed.</li>
+    <li>DEF-005: Incorrect Playwright logout link locator - fixed and passed.</li>
+  </ul>
+
+  <h2>Regression Status</h2>
+  <p>Frontend build passed. Backend package passed. Live API tests passed. Playwright tests passed after locator fixes.</p>
+</body>
+</html>

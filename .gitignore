@@ -1,0 +1,32 @@
+# Environment configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Java and Maven
+backend/target/
+*.class
+*.log
+
+# React build output and dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+automation/**/node_modules/
+automation/**/test-results/
+automation/**/playwright-report/
+frontend/test-results/
+frontend/playwright-report/
+.last-run.json
+
+# Python local tooling
+__pycache__/
+*.py[cod]
+
+# IDE and operating system files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
