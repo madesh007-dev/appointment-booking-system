@@ -1,8 +1,9 @@
+
 CREATE DATABASE IF NOT EXISTS appointment_booking
     CHARACTER SET utf8mb4
     COLLATE utf8mb4_0900_ai_ci;
 
-USE appointment_booking;
+USE railway;
 
 CREATE TABLE roles (
     id BIGINT NOT NULL AUTO_INCREMENT,
