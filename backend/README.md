@@ -33,8 +33,16 @@ Apply `..\database\schema.sql` using a local MySQL administrator account. Create
 To run the unit tests:
 
 ```powershell
-mvn test
+mvn clean test
 ```
+
+Live REST Assured tests require a running backend and local database; enable them explicitly:
+
+```powershell
+mvn "-Dapi.tests.enabled=true" "-Dtest=LiveApiTest" test
+```
+
+For Railway deployment setup and the current application status, see [`../docs/deployment.md`](../docs/deployment.md) and the [API reference](../docs/api-documentation.md).
 
 ## API Entry Points
 
@@ -60,4 +68,4 @@ Register the intended operator through the normal registration endpoint, then ha
 - Booking creation locks the availability row and checks interval overlap in a `READ_COMMITTED` transaction.
 - Customers may cancel pending or approved bookings at least 24 hours before start. Administrators may transition pending bookings to approved, rejected, or cancelled, and approved bookings to cancelled or completed.
 
-Exact endpoint payloads and status codes will be consolidated in the project API documentation phase.
+Exact endpoint payloads and status codes are documented in [`../docs/api-documentation.md`](../docs/api-documentation.md).

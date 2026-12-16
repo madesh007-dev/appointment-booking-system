@@ -144,7 +144,9 @@ See [`docs/test-plan.md`](docs/test-plan.md), [`docs/test-cases.xlsx`](docs/test
 
 Completed locally: application implementation, MySQL integration, unit and live API testing, Playwright smoke tests, API documentation, Postman collection, test reports, and actual UI screenshots.
 
-Not represented as complete: GitHub remote publication, production deployment, cross-browser testing, and demonstration video. These require additional setup/approval and verification.
+Completed: public GitHub publication at [madesh007-dev/appointment-booking-system](https://github.com/madesh007-dev/appointment-booking-system).
+
+Not represented as complete: production deployment, cross-browser testing, and demonstration video. See [`docs/deployment.md`](docs/deployment.md) for the deployment setup; production hosting still requires account setup, configuration, and live verification.
 
 ## Security Notes
 
